@@ -15,4 +15,4 @@ Magic Michael 是我为个人投资研究设计的长期 AI 系统。它试图�
 
 公开仓库是经过完全去敏的架构 Demo，不包含真实聊天、API、持仓和私有研究成果。完整项目目前仍在持续研究和实战验证。
 
-GitHub：`待公开仓库创建后补充`
+GitHub：https://github.com/AlanYK9/Magic_Michael
