@@ -1,0 +1,45 @@
+{
+  "question": "某项新技术可能带来哪些上游机会？",
+  "as_of": "2026-01-15T09:00:00+08:00",
+  "sources": [
+    {
+      "id": "SRC-001",
+      "domain": "investor_view",
+      "published_at": "2026-01-14T20:00:00+08:00",
+      "content": "下一代产品的散热功耗提高，需要关注新增材料约束。"
+    },
+    {
+      "id": "SRC-002",
+      "domain": "external_reference",
+      "published_at": "2026-01-10T10:00:00+08:00",
+      "content": "行业路线图预计下一代产品热设计功耗上升。"
+    },
+    {
+      "id": "SRC-003",
+      "domain": "ai_hypothesis",
+      "published_at": "2026-01-15T08:30:00+08:00",
+      "content": "高导热材料供应商可能受益，但仍需验证认证、产能和估值。"
+    }
+  ],
+  "claims": [
+    {
+      "id": "CLM-001",
+      "text": "下一代产品可能提高散热要求。",
+      "kind": "factual_candidate",
+      "evidence_ids": ["SRC-001", "SRC-002"]
+    },
+    {
+      "id": "CLM-002",
+      "text": "高导热材料供应商可能获得新增需求。",
+      "kind": "inference",
+      "evidence_ids": ["SRC-002", "SRC-003"]
+    }
+  ],
+  "prediction": {
+    "id": "PRD-001",
+    "claim_id": "CLM-002",
+    "horizon": "90d",
+    "success_condition": "后续权威资料确认新增材料用量或供应商订单",
+    "failure_condition": "产品规格未采用该材料，或供应商无法通过认证"
+  }
+}

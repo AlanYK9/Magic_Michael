@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+demo/generated_result.json
+
+# Never commit credentials or private production data.
+.env
+.env.*
+api/
+secrets/
+private/
+inputs/
+outputs/
+portfolio/
+chat_records/
